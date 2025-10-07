@@ -1,0 +1,22 @@
+import { Env } from './schema';
+declare const _default: (() => Env) & import("@nestjs/config").ConfigFactoryKeyHost<{
+    NODE_ENV: "development" | "test" | "production";
+    APP_PORT: number;
+    APP_VERSION: string;
+    LOG_LEVEL: "error" | "log" | "warn" | "debug" | "verbose";
+    DATABASE_HOST: string;
+    DATABASE_PORT: number;
+    DATABASE_USER: string;
+    DATABASE_PASSWORD: string;
+    DATABASE_NAME: string;
+    DATABASE_SSL: boolean;
+    JWT_SECRET: string;
+    JWT_EXPIRES_IN: string;
+    RATE_LIMIT_TTL: number;
+    RATE_LIMIT_LIMIT: number;
+    ADMIN_EMAIL: string;
+    ADMIN_PASSWORD: string;
+    ENABLE_RUN_MIGRATIONS_ON_BOOT: boolean;
+    GIT_SHA?: string | undefined;
+}>;
+export default _default;
